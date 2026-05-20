@@ -1,0 +1,108 @@
+{
+  "Contact": {
+    "Name": "Sriman Katipally",
+    "Phone": "608-622-7293",
+    "Email": "srimank0156@gmail.com"
+  },
+  "Professional_Summary": "Network and Cloud Security Engineer with 6 years of experience supporting enterprise networking, security, and hybrid cloud environments across healthcare, financial services, and manufacturing domains. Strong background in firewall security, data center networking, cloud connectivity, and network automation. Proven ability to design secure network architectures, support compliance initiatives, and automate operational tasks to improve reliability and performance.",
+  "Technical_Skills": {
+    "Cloud_And_Hybrid_Networking": "AWS (VPC, Transit Gateway, Direct Connect, CloudWatch, VPC Flow Logs), Azure (VNet, VPN Gateway, ExpressRoute, NSG), Hybrid VPN Connectivity",
+    "Network_Security": "Palo Alto NGFW, Panorama, FortiGate, FortiManager, Check Point Firewalls, Cisco Firepower, Cloudflare WAF, Zscaler",
+    "Routing_And_Switching": "Cisco Nexus 9k/7k/5k, Cisco ACI, Arista Switches, BGP, OSPF, EIGRP, VXLAN, MPLS, VRF",
+    "Data_Center_Technologies": "Spine-Leaf Architecture, VXLAN EVPN, Cisco UCS, SAN Switching (Cisco MDS, Brocade), VMware NSX",
+    "Load_Balancing": "F5 BIG-IP LTM/GTM, Citrix NetScaler",
+    "Automation_And_Scripting": "Ansible, Terraform, Python, REST APIs",
+    "Monitoring_And_Troubleshooting": "SolarWinds, Splunk, Nagios, Wireshark, SNMP, CloudWatch",
+    "Wireless_Networking": "Cisco Meraki, Aruba Wireless, ClearPass, ClientMatch",
+    "Protocols": "TCP/IP, DNS, DHCP, IPsec, SSL/TLS, HTTP/HTTPS"
+  },
+  "Certifications": [
+    "CCNA",
+    "CCNP"
+  ],
+  "Professional_Experience": [
+    {
+      "Company": "Overlake Medical Center & Clinics",
+      "Role": "Senior Network Engineer",
+      "Location": "Washington",
+      "Duration": "Jun 2025 \u2013 Present",
+      "Responsibilities": [
+        "Designed and supported hybrid cloud connectivity between on-prem data centers and AWS using Transit Gateway, Direct Connect, and IPsec VPN failover",
+        "Managed Palo Alto firewalls (PA-5250, PA-5280) using Panorama, implementing App-ID, Threat Prevention, URL filtering, and security policies",
+        "Integrated Cloudflare DNS, CDN, and WAF to protect healthcare web applications from DDoS and web-based threats",
+        "Forwarded firewall and VPC Flow Logs to Splunk for centralized monitoring and security analysis",
+        "Supported Cisco ACI fabric with micro-segmentation policies to control east-west traffic in data center environments",
+        "Configured VXLAN EVPN on Cisco Nexus 9300 switches to support scalable multi-tenant workloads",
+        "Monitored AWS network performance using CloudWatch dashboards and alerting",
+        "Implemented Cisco ISE for device profiling and role-based network access control",
+        "Supported site-to-site and remote access VPNs across Palo Alto and Cisco ISR/ASR platforms",
+        "Administered Infoblox for DNS, DHCP, and IP address management",
+        "Developed Ansible playbooks to automate firewall rule validation and network device configuration backups",
+        "Assisted with HIPAA compliance initiatives by providing network security evidence and audit documentation",
+        "Troubleshot application latency and connectivity issues across cloud and on-prem environments",
+        "Participated in network capacity planning and performance optimization activities"
+      ]
+    },
+    {
+      "Company": "Fidelity Investments",
+      "Role": "Network Security Engineer",
+      "Location": "San Francisco",
+      "Duration": "Jun 2024 \u2013 May 2025",
+      "Responsibilities": [
+        "Supported AWS and Azure networking environments with secure VPC/VNet design aligned to PCI-DSS requirements",
+        "Implemented centralized traffic inspection using Palo Alto VM-Series firewalls in cloud environments",
+        "Configured Direct Connect and ExpressRoute connectivity with BGP routing for reliable hybrid access",
+        "Managed FortiGate firewalls using FortiManager, including VPNs and security profiles",
+        "Supported F5 BIG-IP LTM/GTM for load balancing and SSL offloading of financial applications",
+        "Configured Arista and Cisco Nexus switches in spine-leaf architecture for data center connectivity",
+        "Assisted with Cisco Meraki wireless deployments, RF optimization, and WPA3 security",
+        "Automated Azure network deployments using Terraform modules for VNets, NSGs, and VPN gateways",
+        "Used SolarWinds and Splunk for network monitoring, alerting, and performance analysis",
+        "Performed packet captures using Wireshark to troubleshoot complex Layer 2 and Layer 3 issues",
+        "Maintained routing protocols including BGP, OSPF, and EIGRP",
+        "Integrated ServiceNow workflows for firewall change management and approvals",
+        "Provided support for disaster recovery testing and network failover validation",
+        "Maintained detailed network documentation and standard operating procedures"
+      ]
+    },
+    {
+      "Company": "AT&T",
+      "Role": "Network Engineer",
+      "Location": "New York",
+      "Duration": "Oct 2022 \u2013 May 2024",
+      "Responsibilities": [
+        "Supported enterprise WAN connectivity delivered via carrier-grade services, including MPLS Layer 3 VPN, Dedicated Internet Access (DIA), Ethernet Private Line (EPL), and broadband circuits",
+        "Configured and maintained BGP peering between enterprise WAN edge routers and service provider networks, implementing prefix lists, route maps, and traffic engineering policies",
+        "Managed redundant WAN circuits across geographically diverse sites to ensure high availability and business continuity",
+        "Coordinated circuit provisioning, turn-ups, upgrades, and migrations with carrier operations and NOC teams",
+        "Monitored WAN performance metrics such as latency, jitter, packet loss, and throughput to ensure adherence to service-level agreements (SLAs)",
+        "Implemented QoS policies on WAN edge devices to prioritize voice, video, and mission-critical application traffic",
+        "Supported SD-WAN deployments leveraging a mix of MPLS and internet-based circuits for optimized application routing",
+        "Troubleshot telecom-related issues including last-mile outages, BGP route flapping, MTU mismatches, and asymmetric routing",
+        "Performed circuit migrations from legacy MPLS networks to hybrid and internet-based WAN architectures",
+        "Validated carrier handoffs using packet captures and traffic analysis to confirm routing, MTU, and performance compliance",
+        "Integrated WAN connectivity with cloud providers using Direct Connect, ExpressRoute, and secure IPsec VPN tunnels",
+        "Supported WAN edge routing platforms such as Cisco ISR and ASR series routers",
+        "Participated in planned maintenance windows and coordinated testing during carrier network changes",
+        "Assisted with root cause analysis (RCA) and implemented corrective actions for recurring WAN incidents",
+        "Maintained accurate telecommunications documentation, including circuit inventories, diagrams, and escalation procedures"
+      ]
+    },
+    {
+      "Company": "Infosys",
+      "Role": "Network Engineer",
+      "Location": "Hyderabad",
+      "Duration": "Jun 2020 \u2013 Jul 2022",
+      "Responsibilities": [
+        "Supported multi-tenant enterprise networks using VRF and VLAN segmentation",
+        "Managed Cisco Meraki environments for multiple client networks via centralized dashboard",
+        "Deployed and supported SD-WAN solutions for client branch connectivity",
+        "Configured firewall policies, VPNs, and routing for small and mid-size enterprises",
+        "Monitored client networks using SolarWinds and Nagios",
+        "Performed troubleshooting for connectivity, performance, and security incidents",
+        "Assisted with client migrations to cloud and colocation environments",
+        "Maintained network documentation, diagrams, and asset inventories"
+      ]
+    }
+  ]
+}

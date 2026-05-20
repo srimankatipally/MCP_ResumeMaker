@@ -1,0 +1,19 @@
+{
+  "name": "mcp-resumemaker",
+  "version": "1.0.0",
+  "description": "Standalone MCP server for Resumeman — scrape JDs, validate resumes, build DOCX",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "mcp-resumemaker": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "docx": "^9.0.0",
+    "dotenv": "^16.6.1",
+    "zod": "^3.24.0"
+  }
+}
