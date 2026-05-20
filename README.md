@@ -2,6 +2,20 @@
 
 Fully independent MCP server for resume tailoring. Scrape job descriptions, validate tailored resumes, and build DOCX files. Works with any MCP-compatible agent (Codex CLI, Claude, Cursor, etc.).
 
+## Quick Start (after cloning)
+
+```bash
+git clone <repo-url>
+cd MCP_ResumeMaker
+npm ci                       # exact deps from package-lock.json
+cp .env.example .env         # then edit .env and add your Firecrawl API key
+node index.js                # starts the MCP stdio server
+```
+
+Requires **Node.js 20+**. Get a Firecrawl API key at <https://firecrawl.dev>.
+
+The `postinstall` script auto-creates `jds/`, `data/`, and `resumes/` directories. They are gitignored — every clone starts with empty output folders, which is intentional (your tailored resumes and scraped JDs are personal and stay local).
+
 ## Setup
 
 ```bash
